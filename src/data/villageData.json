@@ -1,0 +1,50 @@
+[
+  {
+    "id": 101,
+    "name_en": "Ramapur",
+    "name_hi": "रामापुर",
+    "district": "Bhopal",
+    "lat": 23.25,
+    "lng": 77.41,
+    "sc_percent": 62,
+    "progress": 85,
+    "status": "Good Progress",
+    "gaps": ["None"]
+  },
+  {
+    "id": 102,
+    "name_en": "Shyamnagar",
+    "name_hi": "श्यामनगर",
+    "district": "Indore",
+    "lat": 22.71,
+    "lng": 75.85,
+    "sc_percent": 58,
+    "progress": 65,
+    "status": "Moderate Progress",
+    "gaps": ["Road Connectivity"]
+  },
+  {
+    "id": 103,
+    "name_en": "Ghanshyampur",
+    "name_hi": "घनश्यामपुर",
+    "district": "Jabalpur",
+    "lat": 23.16,
+    "lng": 79.93,
+    "sc_percent": 71,
+    "progress": 45,
+    "status": "Poor Progress",
+    "gaps": ["Water Supply", "School Infrastructure"]
+  },
+  {
+    "id": 104,
+    "name_en": "Sitarampur",
+    "name_hi": "सीतारामपुर",
+    "district": "Ujjain",
+    "lat": 23.17,
+    "lng": 75.78,
+    "sc_percent": 55,
+    "progress": 95,
+    "status": "Good Progress",
+    "gaps": ["None"]
+  }
+]
